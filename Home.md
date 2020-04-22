@@ -1,3 +1,7 @@
+
+#2020-04-20
+Jag har fixat så att man kan ändra i sitt konto, exepmelvis ändra lösenord eller användarnamn. Jag hade problem med det först men sen märkte jag att jag hade råkat skriva "from" istället för "form" och att jag även hade blandat ihop veriablerna eftersom jag hade blandat svenska och engelska, men jag ändrade det och nu fungerar det att ändra i sitt kosnto. Nästa gång ska jag fixa så att man kan radera konton och även börja på att man skall kunna chatta med andra användare. 
+
 #2020-04-10
 Jag har gjort det möjligt att ändra i kontot och har även fixat med sessions för att hålla reda på vilka användare som är inloggade. 
 
