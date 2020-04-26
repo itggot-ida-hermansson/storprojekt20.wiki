@@ -1,7 +1,7 @@
 # 2020-04-26
 Idag har jag fixat så att alla routers är kopplade rätt så att man exempelvis kommer tillbaka till rätt sida efter man bytt lösenord. Jag har fixat så att man inte ser lösenordet när man skriver in det, med jag har inte hashat det än men jag gör det senare om jag hinner. Jag har även fixat till min css, som fortfarande inte är värdens finaste, men jag har iaf fixat lite css på startsidan och fixat så det ser lite bättre ut när man skapar ett nytt konto. 
 
-# 2020-04-20
+# 2020-04-23
 Jag har fixat så att man kan ändra i sitt konto, exepmelvis ändra lösenord eller användarnamn. Jag hade problem med det först men sen märkte jag att jag hade råkat skriva "from" istället för "form" och att jag även hade blandat ihop variablerna eftersom jag hade blandat svenska och engelska, men jag ändrade det och nu fungerar det att ändra i sitt konto. Nästa gång ska jag fixa så att man kan radera konton och även börja kolla om jag kan fixa så att man kan chatta med andra användare. 
 
 # 2020-04-11
