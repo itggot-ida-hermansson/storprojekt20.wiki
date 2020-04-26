@@ -4,7 +4,7 @@ Idag har jag fixat så att alla routers är kopplade rätt så att man exempelvi
 # 2020-04-23
 Jag har fixat så att man kan ändra i sitt konto, exepmelvis ändra lösenord eller användarnamn. Jag hade problem med det först men sen märkte jag att jag hade råkat skriva "from" istället för "form" och att jag även hade blandat ihop variablerna eftersom jag hade blandat svenska och engelska, men jag ändrade det och nu fungerar det att ändra i sitt konto. Nästa gång ska jag fixa så att man kan radera konton och även börja kolla om jag kan fixa så att man kan chatta med andra användare. 
 
-# 2020-04-11
+# 2020-04-16
 Har lagt till css och skapat ett grid. Jag hade lite problem med gridet eftersom jag bara ville att det skulle visas ibland man jag fixade det genom att lägga till `showGrid:false` och `showGrid:true`, så att det endast visas när jag vill
 
 # 2020-04-10
