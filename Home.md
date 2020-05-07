@@ -1,3 +1,6 @@
+#2020-05-07
+Jag har börjat på kompleteringarna och har nu fixat så att det går att chatta. Jag fick problem med att det i tabellen saknades vilken av de två chattarna det var som hade skrivit så jag fick lägga till det. Jag ska fixa REST och döpa om mina routers imon
+
 # 2020-04-26
 Idag har jag fixat så att alla routers är kopplade rätt så att man exempelvis kommer tillbaka till rätt sida efter man bytt lösenord. Jag har fixat så att man inte ser lösenordet när man skriver in det, med jag har inte hashat det än men jag gör det senare om jag hinner. Jag har även fixat till min css, som fortfarande inte är värdens finaste, men jag har iaf fixat lite css på startsidan och fixat så det ser lite bättre ut när man skapar ett nytt konto. 
 
