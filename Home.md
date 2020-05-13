@@ -1,3 +1,6 @@
+# 2020-05-13
+Jag har förbättrat min felhantering och lagt till kommentarer i koden. 
+
 # 2020-05-12
 Jag har flyttat slimfiler till kataloger som matchar roternas namn och har även dömp om alla routers utifrån RESTful routers. Har även fixat krypterade lösenord med BCrypt så att passordet inte lagras i klartext i databasen. 
 # 2020-05-07
